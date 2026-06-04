@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحلات دهب ٢٠٢٦ - Tourize Egypt</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* ══════════════ ROOT VARIABLES ══════════════ */
+:root {
+  --navy: #0d1b2a;
+  --navy-mid: #162236;
+  --navy-light: #1e3250;
+  --gold: #c9a84c;
+  --gold-light: #e2c97e;
+  --teal: #1a7f8e;
+  --teal-light: #22a8bc;
+  --white: #ffffff;
+  --off-white: #f8f5ee;
+  --gray-light: #e8e2d5;
+  --shadow: 0 4px 24px rgba(13,27,42,0.22);
+  --shadow-gold: 0 2px 16px rgba(201,168,76,0.22);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  background: #0d1b2a;
+  color: var(--navy);
+  direction: rtl;
+}
+
+/* ══════════════ EDITABLE HINT ══════════════ */
+[contenteditable]:focus {
+  outline: 2px dashed var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+  background: rgba(201,168,76,0.08);
+}
+[contenteditable]:hover:not(:focus) {
+  outline: 1px dashed rgba(201,168,76,0.4);
+  outline-offset: 2px;
+  border-radius: 3px;
+  cursor: text;
+}
+
+/* ══════════════ PAGE ══════════════ */
+.page {
+  width: 960px;
+  margin: 0 auto;
+  background: var(--off-white);
+  position: relative;
+}
+
+/* ══════════════ HEADER WITH DAHAB BG ══════════════ */
+.header {
+  position: relative;
+  min-height: 200px;
+  overflow: hidden;
+  border-bottom: 4px solid var(--gold);
+}
+
+/* Dahab background image via Unsplash */
+.header-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200&q=80');
+  background-size: cover;
+  background-position: center 40%;
+  filter: brightness(0.45) saturate(1.1);
+}
+
+.header-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(13,27,42,0.82) 0%,
+    rgba(13,27,42,0.55) 50%,
+    rgba(26,74,110,0.65) 100%
+  );
+}
+
+.header-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 36px 20px;
+  gap: 20px;
+}
+
+/* ── Logo Square ── */
+.logo-wrap {
+  flex-shrink: 0;
+  width: 130px;
+  height: 130px;
+  border: 3px solid var(--gold);
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  background: var(--navy);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.logo-placeholder {
+  text-align: center;
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 8px;
+}
+
+/* ── Header Center ── */
+.header-center { text-align: center; flex: 1; }
+
+.header-title {
+  font-size: 58px;
+  font-weight: 900;
+  color: var(--gold-light);
+  line-height: 1;
+  text-shadow: 0 3px 16px rgba(0,0,0,0.6);
+  display: block;
+}
+
+.header-subtitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  margin-top: 6px;
+  display: block;
+}
+
+.header-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 900;
+  font-size: 14px;
+  padding: 4px 22px;
+  border-radius: 20px;
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+/* ── Header Right ── */
+.header-right { text-align: left; flex-shrink: 0; }
+
+.company-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--gold-light);
+  display: block;
+}
+
+.company-tagline {
+  font-size: 11px;
+  color: rgba(255,255,255,0.65);
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+/* ══════════════ SECTION ══════════════ */
+.section { padding: 24px 32px 0; }
+
+.section-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-title .bar {
+  width: 5px; height: 26px;
+  background: linear-gradient(to bottom, var(--gold), var(--teal));
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 18px;
+}
+.divider .line {
+  flex: 1; height: 2px;
+  background: linear-gradient(to left, transparent, var(--gold), transparent);
+}
+.divider .label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+
+/* ══════════════ TRIP BOXES ══════════════ */
+.trips-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+  resize: vertical;
+}
+
+.trip-box {
+  background: var(--navy);
+  border-radius: 12px;
+  padding: 18px 22px;
+  border: 2px solid var(--gold);
+  box-shadow: var(--shadow-gold);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  overflow: hidden;
+  min-height: 90px;
+}
+.trip-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to left, var(--teal-light), var(--gold));
+}
+
+.trip-icon { font-size: 32px; flex-shrink: 0; }
+
+.trip-nights {
+  font-size: 20px; font-weight: 900;
+  color: var(--gold-light); line-height: 1.1;
+}
+.trip-days {
+  font-size: 13px; color: rgba(255,255,255,0.82);
+  font-weight: 500; margin-top: 2px;
+}
+.trip-depart {
+  font-size: 11px; color: var(--teal-light);
+  font-weight: 600; margin-top: 6px;
+  background: rgba(26,127,142,0.18);
+  display: inline-block;
+  padding: 2px 10px; border-radius: 20px;
+}
+
+/* ══════════════ INCLUDES ══════════════ */
+.includes-box {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin-bottom: 22px;
+  border: 1.5px solid rgba(201,168,76,0.35);
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-wrap: wrap;
+  min-height: 60px;
+}
+
+.includes-label {
+  font-size: 13px; font-weight: 700;
+  color: var(--gold);
+  margin-left: 18px;
+  white-space: nowrap; flex-shrink: 0;
+}
+
+.includes-items { display: flex; gap: 20px; flex-wrap: wrap; }
+
+.includes-item {
+  display: flex; align-items: center; gap: 8px;
+  color: var(--white); font-size: 13px; font-weight: 500;
+}
+
+.check-icon {
+  width: 20px; height: 20px;
+  background: var(--gold); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; color: var(--navy); font-weight: 900;
+  flex-shrink: 0;
+}
+
+/* ══════════════ TABLE ══════════════ */
+.table-wrapper {
+  background: var(--white);
+  border-radius: 14px;
+  overflow: visible;
+  box-shadow: var(--shadow);
+  border: 1.5px solid var(--gray-light);
+  margin-bottom: 28px;
+}
+
+/* RESIZABLE COLUMN WIDTHS via CSS vars */
+.col-grid {
+  display: grid;
+  grid-template-columns:
+    var(--col0, 44px)
+    var(--col1, 1fr)
+    var(--col2, 1.7fr)
+    var(--col3, 0.75fr)
+    var(--col4, 0.85fr)
+    var(--col5, 0.85fr);
+}
+
+.table-head {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  border-radius: 14px 14px 0 0;
+  overflow: hidden;
+}
+
+.th {
+  padding: 13px 10px;
+  font-size: 12px; font-weight: 800;
+  color: var(--gold-light);
+  text-align: center;
+  border-left: 1px solid rgba(255,255,255,0.08);
+  line-height: 1.4;
+}
+.th:last-child { border-left: none; }
+
+.table-body { border-radius: 0 0 14px 14px; overflow: hidden; }
+
+.tr {
+  border-bottom: 1px solid var(--gray-light);
+  min-height: 52px;
+  transition: background 0.12s;
+}
+.tr:last-child { border-bottom: none; }
+.tr:nth-child(even) { background: #f4f0e8; }
+.tr:nth-child(odd) { background: var(--white); }
+.tr:hover { background: #eaf5f7; }
+
+.td {
+  padding: 10px 8px;
+  font-size: 12px; color: var(--navy);
+  text-align: center;
+  border-left: 1px solid var(--gray-light);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 500; line-height: 1.4;
+  min-height: 52px;
+  word-break: break-word;
+}
+.td:last-child { border-left: none; }
+
+.td.num {
+  font-size: 13px; font-weight: 800;
+  color: var(--navy);
+  background: rgba(201,168,76,0.1);
+}
+.td.price {
+  font-weight: 800; color: var(--teal); font-size: 13px;
+}
+.td.price-main {
+  font-weight: 900; color: var(--navy); font-size: 14px;
+  background: rgba(26,127,142,0.06);
+}
+
+/* Row add/remove buttons */
+.row-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 10px 16px 14px;
+}
+.btn-add, .btn-remove {
+  font-family: 'Cairo', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.btn-add {
+  background: var(--gold); color: var(--navy);
+}
+.btn-add:hover { background: var(--gold-light); }
+.btn-remove {
+  background: #f0e8e8; color: #a03030; border: 1px solid #dcc;
+}
+.btn-remove:hover { background: #f8d8d8; }
+
+/* ══════════════ PACKAGES ══════════════ */
+.packages-header {
+  background: linear-gradient(135deg, var(--gold) 0%, #a87c28 100%);
+  border-radius: 12px;
+  padding: 13px 24px;
+  text-align: center;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.packages-header .pkg-title {
+  font-size: 18px; font-weight: 900; color: var(--navy);
+}
+
+.packages-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.pkg-box {
+  background: var(--navy);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid rgba(201,168,76,0.4);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.pkg-top {
+  background: linear-gradient(135deg, var(--gold) 0%, #b8902a 100%);
+  padding: 14px 16px;
+  text-align: center;
+}
+.pkg-top .pkg-num {
+  font-size: 10px; font-weight: 700;
+  color: rgba(13,27,42,0.6);
+  letter-spacing: 2px;
+}
+.pkg-top .pkg-icon { font-size: 26px; display: block; margin-bottom: 2px; }
+.pkg-top .pkg-name { font-size: 17px; font-weight: 900; color: var(--navy); margin-top: 2px; }
+
+.pkg-body { flex: 1; padding: 14px 16px; }
+
+.pkg-item {
+  display: flex; align-items: flex-start; gap: 8px;
+  color: rgba(255,255,255,0.88);
+  font-size: 12.5px; font-weight: 500;
+  margin-bottom: 9px; line-height: 1.4;
+}
+.pkg-item .dot {
+  width: 6px; height: 6px;
+  background: var(--gold); border-radius: 50%;
+  flex-shrink: 0; margin-top: 5px;
+}
+
+.pkg-item-text { flex: 1; }
+
+.pkg-item-del {
+  background: none; border: none; cursor: pointer;
+  color: rgba(255,100,100,0.5); font-size: 13px;
+  padding: 0 2px; flex-shrink: 0;
+  transition: color 0.15s;
+}
+.pkg-item-del:hover { color: rgba(255,100,100,1); }
+
+.pkg-add-item {
+  background: rgba(201,168,76,0.1);
+  border: 1.5px dashed rgba(201,168,76,0.35);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 11px;
+  color: rgba(201,168,76,0.8);
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  margin-top: 6px;
+  transition: all 0.15s;
+}
+.pkg-add-item:hover { background: rgba(201,168,76,0.2); }
+
+.pkg-footer {
+  background: rgba(201,168,76,0.1);
+  border-top: 1.5px solid rgba(201,168,76,0.25);
+  padding: 12px 16px;
+  text-align: center;
+}
+.pkg-price {
+  font-size: 22px; font-weight: 900;
+  color: var(--gold-light); display: block;
+}
+.pkg-price-label {
+  font-size: 10px; color: rgba(255,255,255,0.5); margin-top: 2px;
+}
+
+/* ══════════════ NOTES ══════════════ */
+.notes-box {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 18px 24px;
+  border: 1.5px solid var(--gray-light);
+  box-shadow: 0 2px 12px rgba(13,27,42,0.06);
+  margin-bottom: 8px;
+}
+.notes-title {
+  font-size: 13px; font-weight: 800; color: var(--navy);
+  margin-bottom: 12px;
+  display: flex; align-items: center; gap: 8px;
+}
+.notes-title::before {
+  content: '';
+  display: inline-block;
+  width: 4px; height: 18px;
+  background: var(--gold); border-radius: 2px;
+}
+
+.note-list { list-style: none; }
+
+.note-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 12.5px; color: #3a4a5c; font-weight: 500;
+  margin-bottom: 10px; line-height: 1.6;
+}
+.note-item:last-child { margin-bottom: 0; }
+.note-dot {
+  width: 7px; height: 7px;
+  background: var(--teal); border-radius: 50%;
+  flex-shrink: 0; margin-top: 6px;
+}
+.note-text { flex: 1; }
+.note-del {
+  background: none; border: none; cursor: pointer;
+  color: rgba(200,80,80,0.4); font-size: 14px; flex-shrink: 0;
+  transition: color 0.15s;
+}
+.note-del:hover { color: rgb(200,80,80); }
+
+.btn-add-note {
+  font-family: 'Cairo', sans-serif;
+  font-size: 12px; font-weight: 700;
+  background: rgba(26,127,142,0.1);
+  border: 1.5px dashed rgba(26,127,142,0.4);
+  color: var(--teal);
+  padding: 7px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: all 0.15s;
+  display: inline-block;
+}
+.btn-add-note:hover { background: rgba(26,127,142,0.18); }
+
+/* ══════════════ FOOTER ══════════════ */
+.footer {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+  margin-top: 24px;
+  padding: 18px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 3px solid var(--gold);
+  gap: 16px;
+}
+.footer-brand { font-size: 18px; font-weight: 800; color: var(--gold-light); }
+.footer-tagline { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 3px; }
+.footer-center { text-align: center; font-size: 11px; color: rgba(255,255,255,0.55); }
+.footer-year { font-size: 13px; color: var(--gold); font-weight: 700; display: block; margin-bottom: 3px; }
+.footer-left { text-align: left; }
+.footer-social-title { color: var(--gold-light); font-size: 12px; font-weight: 700; }
+.footer-social { color: rgba(255,255,255,0.6); font-size: 11px; margin-top: 4px; }
+
+/* ══════════════ EDIT TOOLBAR ══════════════ */
+.edit-toolbar {
+  background: var(--navy);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.toolbar-label {
+  font-size: 11px; color: var(--gold); font-weight: 700; letter-spacing: 1px;
+  white-space: nowrap;
+}
+.toolbar-btn {
+  font-family: 'Cairo', sans-serif;
+  font-size: 11px; font-weight: 700;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(201,168,76,0.3);
+  color: rgba(255,255,255,0.85);
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.toolbar-btn:hover { background: rgba(201,168,76,0.2); border-color: var(--gold); color: var(--gold-light); }
+.toolbar-sep {
+  width: 1px; height: 20px;
+  background: rgba(255,255,255,0.15);
+  flex-shrink: 0;
+}
+.toolbar-hint {
+  font-size: 10px; color: rgba(255,255,255,0.4);
+  margin-right: auto;
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ EDIT TOOLBAR ══════════════ -->
+<div class="edit-toolbar">
+  <span class="toolbar-label">🛠 أدوات التعديل</span>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" onclick="addRow()">➕ إضافة صف للجدول</button>
+  <button class="toolbar-btn" onclick="removeLastRow()">➖ حذف آخر صف</button>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" onclick="addNote()">➕ إضافة ملاحظة</button>
+  <div class="toolbar-sep"></div>
+  <button class="toolbar-btn" onclick="printPage()">🖨 طباعة / تصدير PDF</button>
+  <span class="toolbar-hint">💡 اضغط على أي نص لتعديله مباشرة</span>
+</div>
+
+<!-- ══════════════ PAGE ══════════════ -->
+<div class="page">
+
+  <!-- ─── HEADER ─── -->
+  <div class="header">
+    <div class="header-bg"></div>
+    <div class="header-overlay"></div>
+    <div class="header-content">
+
+      <!-- Logo Square -->
+      <div class="logo-wrap">
+        <img src="/mnt/user-data/uploads/اللوجو.jpeg" alt="Tourize Egypt"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="logo-placeholder" style="display:none;">
+          Tourize<br>Egypt<br>
+          <span style="font-size:10px;opacity:0.6;">Logo</span>
+        </div>
+      </div>
+
+      <!-- Center -->
+      <div class="header-center">
+        <span class="header-title" contenteditable="true">رحلات دهب</span>
+        <span class="header-subtitle" contenteditable="true">خلال شهر ٦  |  أسعار فرع القاهرة والمنصورة</span>
+        <div class="header-badge" contenteditable="true">٢٠٢٦</div>
+      </div>
+
+      <!-- Right -->
+      <div class="header-right">
+        <span class="company-name" contenteditable="true">Tourize Egypt</span>
+        <div class="company-tagline" contenteditable="true">شريكك السياحي الموثوق</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ─── TRIP DATES ─── -->
+  <div class="section" style="padding-top:24px;">
+
+    <div class="section-title">
+      <span class="bar"></span>
+      <span contenteditable="true">مواعيد الرحلات</span>
+    </div>
+
+    <div class="trips-row">
+
+      <!-- رحلة ١ -->
+      <div class="trip-box">
+        <div class="trip-icon" contenteditable="true">🌙</div>
+        <div class="trip-info">
+          <div class="trip-nights" contenteditable="true">رحلة ٤ ليالي  |  ٥ أيام</div>
+          <div class="trip-days" contenteditable="true">رحلة الأحد</div>
+          <div class="trip-depart" contenteditable="true">التحرك كل أحد ليلاً</div>
+        </div>
+      </div>
+
+      <!-- رحلة ٢ -->
+      <div class="trip-box">
+        <div class="trip-icon" contenteditable="true">🌙</div>
+        <div class="trip-info">
+          <div class="trip-nights" contenteditable="true">رحلة ٣ ليالي  |  ٤ أيام</div>
+          <div class="trip-days" contenteditable="true">رحلة الخميس</div>
+          <div class="trip-depart" contenteditable="true">التحرك كل خميس ليلاً</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- السعر يشمل -->
+    <div class="includes-box">
+      <div class="includes-label" contenteditable="true">السعر يشمل:</div>
+      <div class="includes-items">
+        <div class="includes-item">
+          <div class="check-icon">✓</div>
+          <span contenteditable="true">الانتقالات ذهاباً وعودةً</span>
+        </div>
+        <div class="includes-item">
+          <div class="check-icon">✓</div>
+          <span contenteditable="true">الإقامة بالفندق</span>
+        </div>
+        <div class="includes-item">
+          <div class="check-icon">✓</div>
+          <span contenteditable="true">رحلة مجانية للفرد الواحد</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ─── PRICE TABLE ─── -->
+  <div class="section" style="padding-top:0;">
+
+    <div class="divider">
+      <div class="line"></div>
+      <div class="label" contenteditable="true">قائمة أسعار الفنادق</div>
+      <div class="line"></div>
+    </div>
+
+    <div class="table-wrapper">
+
+      <!-- Head -->
+      <div class="table-head col-grid">
+        <div class="th" contenteditable="true">م</div>
+        <div class="th" contenteditable="true">اسم الفندق</div>
+        <div class="th" contenteditable="true">تفاصيل الفندق</div>
+        <div class="th" contenteditable="true">الوجبات</div>
+        <div class="th" contenteditable="true">سعر الفرد<br><small style="font-weight:500;opacity:0.7;">(٥ أيام / أحد)</small></div>
+        <div class="th" contenteditable="true">سعر الفرد<br><small style="font-weight:500;opacity:0.7;">(٤ أيام / خميس)</small></div>
+      </div>
+
+      <!-- Body -->
+      <div class="table-body" id="tableBody">
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">١</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٢</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٣</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٤</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٥</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٦</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٧</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٨</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">٩</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">١٠</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">١١</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+        <div class="tr col-grid">
+          <div class="td num" contenteditable="true">١٢</div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td" contenteditable="true"></div>
+          <div class="td price-main" contenteditable="true"></div>
+          <div class="td price" contenteditable="true"></div>
+        </div>
+
+      </div><!-- /tableBody -->
+
+      <div class="row-controls">
+        <button class="btn-remove" onclick="removeLastRow()">➖ حذف آخر صف</button>
+        <button class="btn-add" onclick="addRow()">➕ إضافة صف جديد</button>
+      </div>
+
+    </div><!-- /table-wrapper -->
+  </div>
+
+  <!-- ─── PACKAGES ─── -->
+  <div class="section" style="padding-top:0;">
+
+    <div class="packages-header">
+      <span>⭐</span>
+      <span class="pkg-title" contenteditable="true">متنساش تسأل عن بكدجات برنامجنا المميز</span>
+      <span>⭐</span>
+    </div>
+
+    <div class="packages-row">
+
+      <!-- Package 1 -->
+      <div class="pkg-box">
+        <div class="pkg-top">
+          <span class="pkg-icon" contenteditable="true">🛥️</span>
+          <div class="pkg-num" contenteditable="true">بكدج ١</div>
+          <div class="pkg-name" contenteditable="true">يخت</div>
+        </div>
+        <div class="pkg-body" id="pkg1-body">
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">رحلة يخت</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()" title="حذف">✕</button>
+          </div>
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">حفلة جبل الطويلات</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()" title="حذف">✕</button>
+          </div>
+          <button class="pkg-add-item" onclick="addPkgItem('pkg1-body')">+ إضافة عنصر</button>
+        </div>
+        <div class="pkg-footer">
+          <span class="pkg-price" contenteditable="true">١٠٥٠ ج</span>
+          <span class="pkg-price-label" contenteditable="true">للفرد الواحد</span>
+        </div>
+      </div>
+
+      <!-- Package 2 -->
+      <div class="pkg-box">
+        <div class="pkg-top">
+          <span class="pkg-icon" contenteditable="true">🏍️</span>
+          <div class="pkg-num" contenteditable="true">بكدج ٢</div>
+          <div class="pkg-name" contenteditable="true">سفاري</div>
+        </div>
+        <div class="pkg-body" id="pkg2-body">
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">رحلة سفاري</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">حفلة جبل الطويلات</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">داي يوز البلو هول</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <button class="pkg-add-item" onclick="addPkgItem('pkg2-body')">+ إضافة عنصر</button>
+        </div>
+        <div class="pkg-footer">
+          <span class="pkg-price" contenteditable="true">١٥٥٠ ج</span>
+          <span class="pkg-price-label" contenteditable="true">للفرد الواحد</span>
+        </div>
+      </div>
+
+      <!-- Package 3 -->
+      <div class="pkg-box" style="border-color:var(--gold);box-shadow:0 4px 24px rgba(201,168,76,0.3);">
+        <div class="pkg-top" style="background:linear-gradient(135deg,#1a7f8e 0%,#0d5a66 100%);">
+          <span class="pkg-icon" contenteditable="true">🌊</span>
+          <div class="pkg-num" contenteditable="true" style="color:rgba(255,255,255,0.7);">بكدج ٣</div>
+          <div class="pkg-name" contenteditable="true" style="color:var(--white);">الكل شامل</div>
+        </div>
+        <div class="pkg-body" id="pkg3-body">
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">رحلة يخت</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">رحلة سفاري</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">حفلة جبل الطويلات</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <div class="pkg-item">
+            <div class="dot"></div>
+            <span class="pkg-item-text" contenteditable="true">داي يوز البلو هول</span>
+            <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+          </div>
+          <button class="pkg-add-item" onclick="addPkgItem('pkg3-body')">+ إضافة عنصر</button>
+        </div>
+        <div class="pkg-footer" style="background:rgba(26,127,142,0.15);border-color:rgba(26,127,142,0.4);">
+          <span class="pkg-price" contenteditable="true" style="color:var(--teal-light);">٢٥٠٠ ج</span>
+          <span class="pkg-price-label" contenteditable="true">للفرد الواحد</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ─── NOTES ─── -->
+  <div class="section" style="padding-top:0;">
+
+    <div class="divider">
+      <div class="line"></div>
+      <div class="label" contenteditable="true">ملاحظات وشروط</div>
+      <div class="line"></div>
+    </div>
+
+    <div class="notes-box">
+      <div class="notes-title" contenteditable="true">ملاحظات مهمة</div>
+
+      <ul class="note-list" id="noteList">
+        <li class="note-item">
+          <div class="note-dot"></div>
+          <span class="note-text" contenteditable="true">الانتقالات: هاي أس أو أتوبيس حسب العدد.</span>
+          <button class="note-del" onclick="this.closest('li').remove()" title="حذف">✕</button>
+        </li>
+        <li class="note-item">
+          <div class="note-dot"></div>
+          <span class="note-text" contenteditable="true">يمكن إضافة كرسي للأطفال بتكلفة إضافية.</span>
+          <button class="note-del" onclick="this.closest('li').remove()">✕</button>
+        </li>
+        <li class="note-item">
+          <div class="note-dot"></div>
+          <span class="note-text" contenteditable="true">يتم إضافة ٢٠٠ جنيه على سعر الفرد فرق نقل من بورسعيد ودمياط.</span>
+          <button class="note-del" onclick="this.closest('li').remove()">✕</button>
+        </li>
+      </ul>
+
+      <button class="btn-add-note" onclick="addNote()">+ إضافة ملاحظة جديدة</button>
+    </div>
+  </div>
+
+  <!-- ─── FOOTER ─── -->
+  <div class="footer">
+    <div>
+      <div class="footer-brand" contenteditable="true">Tourize Egypt</div>
+      <div class="footer-tagline" contenteditable="true">خدمة عملاء طوال الرحلة  |  أعلى معايير الجودة والراحة والأمان</div>
+    </div>
+    <div class="footer-center">
+      <span class="footer-year" contenteditable="true">رحلات دهب ٢٠٢٦</span>
+      <span contenteditable="true">فروعنا: القاهرة – المنصورة</span>
+    </div>
+    <div class="footer-left">
+      <div class="footer-social-title" contenteditable="true">تابعونا على</div>
+      <div class="footer-social" contenteditable="true">Facebook  |  Instagram  |  WhatsApp</div>
+    </div>
+  </div>
+
+</div><!-- /page -->
+
+<script>
+/* ── Arabic numerals map ── */
+const arabicNums = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+function toArabic(n) {
+  return String(n).split('').map(d => arabicNums[parseInt(d)] ?? d).join('');
+}
+
+/* ── Add Table Row ── */
+function addRow() {
+  const tbody = document.getElementById('tableBody');
+  const rows = tbody.querySelectorAll('.tr');
+  const num = rows.length + 1;
+  const row = document.createElement('div');
+  row.className = 'tr col-grid';
+  row.innerHTML = `
+    <div class="td num" contenteditable="true">${toArabic(num)}</div>
+    <div class="td" contenteditable="true"></div>
+    <div class="td" contenteditable="true"></div>
+    <div class="td" contenteditable="true"></div>
+    <div class="td price-main" contenteditable="true"></div>
+    <div class="td price" contenteditable="true"></div>
+  `;
+  tbody.appendChild(row);
+  row.querySelector('.td:nth-child(2)').focus();
+}
+
+/* ── Remove Last Row ── */
+function removeLastRow() {
+  const tbody = document.getElementById('tableBody');
+  const rows = tbody.querySelectorAll('.tr');
+  if (rows.length > 1) {
+    rows[rows.length - 1].remove();
+  }
+}
+
+/* ── Add Package Item ── */
+function addPkgItem(bodyId) {
+  const body = document.getElementById(bodyId);
+  const btn = body.querySelector('.pkg-add-item');
+  const item = document.createElement('div');
+  item.className = 'pkg-item';
+  item.innerHTML = `
+    <div class="dot"></div>
+    <span class="pkg-item-text" contenteditable="true">عنصر جديد</span>
+    <button class="pkg-item-del" onclick="this.closest('.pkg-item').remove()">✕</button>
+  `;
+  body.insertBefore(item, btn);
+  item.querySelector('.pkg-item-text').focus();
+  // select all text
+  const sel = window.getSelection();
+  const range = document.createRange();
+  range.selectNodeContents(item.querySelector('.pkg-item-text'));
+  sel.removeAllRanges();
+  sel.addRange(range);
+}
+
+/* ── Add Note ── */
+function addNote() {
+  const list = document.getElementById('noteList');
+  const li = document.createElement('li');
+  li.className = 'note-item';
+  li.innerHTML = `
+    <div class="note-dot"></div>
+    <span class="note-text" contenteditable="true">ملاحظة جديدة</span>
+    <button class="note-del" onclick="this.closest('li').remove()">✕</button>
+  `;
+  list.appendChild(li);
+  const span = li.querySelector('.note-text');
+  span.focus();
+  const sel = window.getSelection();
+  const range = document.createRange();
+  range.selectNodeContents(span);
+  sel.removeAllRanges();
+  sel.addRange(range);
+}
+
+/* ── Print ── */
+function printPage() {
+  // Hide toolbar and buttons before print
+  const style = document.createElement('style');
+  style.id = 'print-style';
+  style.innerHTML = `
+    @media print {
+      .edit-toolbar, .row-controls, .pkg-add-item,
+      .pkg-item-del, .note-del, .btn-add-note { display: none !important; }
+      body { background: white; }
+      .page { width: 100%; }
+      [contenteditable]:hover:not(:focus), [contenteditable]:focus {
+        outline: none !important; background: transparent !important;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+  window.print();
+  setTimeout(() => style.remove(), 1000);
+}
+
+/* ── Try loading logo as base64 if path fails ── */
+document.querySelector('.logo-wrap img').addEventListener('error', function() {
+  this.style.display = 'none';
+  this.nextElementSibling.style.display = 'flex';
+});
+</script>
+</body>
+</html>
